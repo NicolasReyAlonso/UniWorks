@@ -88,7 +88,7 @@ Cada parte conserva la licencia de su origen:
 | Parte | Licencia | Texto |
 |---|---|---|
 | `uniback/` (backend) | MIT | [`uniback/LICENSE`](uniback/LICENSE) |
-| `gui-components/` (librería `ngt-gui` y aplicación de demostración) | GPL-3.0-or-later | [`gui-components/LICENSE`](gui-components/LICENSE) |
+| `gui-components/` (librería `ngt-gui` y aplicación de demostración) | BSD-3-Clause (salvo CKEditor 5, GPL-2.0-or-later) | [`gui-components/LICENSE`](gui-components/LICENSE) |
 
 El código de terceros incluido en el repositorio mantiene su propia licencia,
 indicada en la cabecera de sus ficheros.

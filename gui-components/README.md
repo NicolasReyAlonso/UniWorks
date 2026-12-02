@@ -69,6 +69,8 @@ standalone: Angular daría a ese árbol de componentes su propio juego de
 servicios y, por ejemplo, un login hecho en uno no lo vería el otro.
 
 ## Licencia
-GPL-3.0-or-later; véase [LICENSE](LICENSE). La librería incluye CKEditor 5
-(GPL-2.0-or-later), por lo que cualquier redistribución debe mantener una
-licencia compatible con la GPL.
+BSD-3-Clause, la del proyecto NextGenDem del que procede; véase [LICENSE](LICENSE).
+La librería incluye CKEditor 5 (GPL-2.0-or-later), que conserva su propia
+licencia en la carpeta del componente `ckeditor-annotations-form`. Mientras lo
+incluya, cualquier compilación de `ngt-gui` queda sujeta en su conjunto a la GPL.
+Está prevista su sustitución por un editor con licencia permisiva.
